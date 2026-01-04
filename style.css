@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(37, 36, 36);
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+section{
+    height: 100%;
+    width: 350px;
+    max-width: 420px;
+    max-height: 850px;
+    background-color: black;
+    border-radius: 15px;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+}
+section::-webkit-scrollbar{
+    display: none;
+}
+
+@media (max-width: 768px) {
+    main {
+        padding: 0;
+        margin: 0;
+    }
+
+    section {
+        width: 100%;
+        max-width: none;
+        height: 100svh;
+        max-height: none;
+        border-radius: 0;
+    }
+}
+
+.all-reels{
+    height: 100%;
+    width: 100%;
+}
+
+
+.reel{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    scroll-snap-align: start;
+}
+
+.reel video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.bottom{
+    position: absolute;
+    bottom: 20px;
+    left: 15px;
+    color: white;
+    width: 80%;
+}
+
+.user{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.user img{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user h4{
+    font-size: 14px;
+}
+
+.user button{
+    padding: 3px 8px;
+    border: none;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.bottom h3{
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.right{
+    position: absolute;
+    right: 10px;
+    bottom: 90px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.right h6{
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.icon{
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.love{
+    color: red;
+}
+
+.big-heart{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 90px;
+    color: #ec368e;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+.sound{
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(0,0,0,0.5);
+  padding: 8px;
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+  z-index: 10;
+}
